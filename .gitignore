@@ -2,8 +2,6 @@
 !.bashrc
 !.gitignore
 !README.md
-!firefox
-!firefox/**
 !fzf
 !fzf/**
 !ghostty
