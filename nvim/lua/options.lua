@@ -27,7 +27,10 @@ vim.opt.undofile = true
 vim.opt.winborder = "rounded"
 vim.opt.wrap = false
 
-vim.keymap.set("n", "-", "<Cmd>edit %:h<CR>", { desc = "Open parent directory" })
+vim.keymap.set('n', '-', function()
+  vim.cmd.edit(vim.fs.dirname(vim.api.nvim_buf_get_name(0):gsub('/$', '')))
+end, { desc = "Open parent directory" })
+
 vim.keymap.set("n", "<C-n>", "<Cmd>cnext | norm zz<CR>", { desc = "Next quickfix item" })
 vim.keymap.set("n", "<C-p>", "<Cmd>cprev | norm zz<CR>", { desc = "Previous quickfix item" })
 vim.keymap.set("n", "<C-t>", "<Cmd>tabe .<CR>", { desc = "Create new tab" })
