@@ -30,7 +30,7 @@ vim.opt.wrap = false
 vim.keymap.set("n", "-", "<Cmd>edit %:h<CR>", { desc = "Open parent directory" })
 vim.keymap.set("n", "<C-n>", "<Cmd>cnext | norm zz<CR>", { desc = "Next quickfix item" })
 vim.keymap.set("n", "<C-p>", "<Cmd>cprev | norm zz<CR>", { desc = "Previous quickfix item" })
-vim.keymap.set("n", "<C-t>", "<Cmd>tabe<CR>", { desc = "Create new tab" })
+vim.keymap.set("n", "<C-t>", "<Cmd>tabe .<CR>", { desc = "Create new tab" })
 vim.keymap.set("n", "<leader>%", "<Cmd>let @+=@%<CR>", { desc = "Copy file path to clipboard" })
 vim.keymap.set("n", "<leader><BS>", "<Cmd>tabc<CR>", { desc = "Close tab" })
 vim.keymap.set("n", "<leader><leader>", "<Cmd>Fzf files<CR>", { desc = "Search files" })
