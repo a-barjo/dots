@@ -13,6 +13,7 @@ vim.g.AlbaGrey8 = "#c5c3e5"
 
 vim.g.AlbaCoral = "#ffb6a8"
 vim.g.AlbaDusk = "#927dc6"
+vim.g.AlbaGreen = "#c5d89c"
 vim.g.AlbaHaze = "#ffddd1"
 vim.g.AlbaLuz = "#ffd284"
 vim.g.AlbaOrange = "#f29b6d"
@@ -21,10 +22,8 @@ vim.g.AlbaPink = "#f29bc5"
 vim.g.AlbaRouge = "#ea8e88"
 vim.g.AlbaWave = "#b6bdea"
 
-vim.g.AlbaBlack = "#151428"
 vim.g.AlbaEditor = vim.g.AlbaTransparent and "none" or vim.g.AlbaBlack
-vim.g.AlbaGreen = "#c5d89c"
-vim.g.AlbaBlue = "#a0c7e8"
+vim.g.AlbaBlack = "#151428"
 vim.g.AlbaWhite = "#ffffff"
 
 -- Editor
