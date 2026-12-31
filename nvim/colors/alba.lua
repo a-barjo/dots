@@ -22,9 +22,9 @@ vim.g.AlbaPink = "#f29bc5"
 vim.g.AlbaRouge = "#ea8e88"
 vim.g.AlbaWave = "#b6bdea"
 
-vim.g.AlbaEditor = vim.g.AlbaTransparent and "none" or vim.g.AlbaBlack
 vim.g.AlbaBlack = "#151428"
 vim.g.AlbaWhite = "#ffffff"
+vim.g.AlbaEditor = vim.g.AlbaTransparent and "none" or vim.g.AlbaBlack
 
 -- Editor
 
@@ -237,7 +237,7 @@ vim.api.nvim_set_hl(0, "@lsp.typemod.operator", { fg = vim.g.AlbaPunctuation })
 vim.api.nvim_set_hl(0, "@lsp.typemod.property.defaultLibrary", { fg = vim.g.AlbaProperty })
 vim.api.nvim_set_hl(0, "@lsp.typemod.string", { fg = vim.g.AlbaString })
 vim.api.nvim_set_hl(0, "@lsp.typemod.struct", { fg = vim.g.AlbaType })
-vim.api.nvim_set_hl(0, "@lsp.typemod.type.defaultLibrary", { fg = vim.g.AlbaNamespace })
+vim.api.nvim_set_hl(0, "@lsp.typemod.type", { fg = vim.g.AlbaType })
 vim.api.nvim_set_hl(0, "@lsp.typemod.variable.readonly.go", { fg = vim.g.AlbaConstant })
 vim.api.nvim_set_hl(0, "@variable.member", { fg = vim.g.AlbaProperty })
 vim.api.nvim_set_hl(0, "@lsp.mod.async", { fg = vim.g.AlbaMisc })
